@@ -1,0 +1,11 @@
+{
+  "symbol": "XAUUSD",
+  "model_type": "rf",
+  "features": 89,
+  "train_rows": 69194,
+  "classifier_classes": [
+    -1,
+    0,
+    1
+  ]
+}

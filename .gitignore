@@ -1,0 +1,49 @@
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ML Models (large binaries)
+*.joblib
+*.pkl
+*.h5
+
+# Large data files
+*.csv
+datasets/
+
+# Database
+*.db
+*.sqlite
+
+# Logs & runtime state
+*.log
+nohup.out
+audit_log.jsonl
+bot_state.json
+risk_guard_state.json
+trade_memory.json
+last_deal_id.txt
+
+# Node
+node_modules/
+package-lock.json
+
+# Build output
+dashboard/dist/
+
+# Claude Code local config
+.claude/
+
+# macOS
+.DS_Store

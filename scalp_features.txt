@@ -1,0 +1,10 @@
+Hour
+DayOfWeek
+Session
+Direction
+SL_Pips
+TP_Pips
+RR_Ratio
+Last10_WinRate
+Last5_AvgProfit
+Streak

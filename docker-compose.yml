@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: .
+    container_name: tradingbot-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - TZ=Asia/Ulaanbaatar
+    env_file:
+      - .env
+    volumes:
+      - ./anka_trading.db:/app/anka_trading.db
+      - ./bot_state.json:/app/bot_state.json
+      - ./trade_memory.json:/app/trade_memory.json
+      - ./risk_guard_state.json:/app/risk_guard_state.json
+      - ./last_deal_id.txt:/app/last_deal_id.txt
+      - ./audit_log.jsonl:/app/audit_log.jsonl
+    restart: unless-stopped
